@@ -4,11 +4,6 @@ from fastapi.middleware.cors import CORSMiddleware
 import debugpy
 from typing import List
 
-import helpers.date_helper
-import helpers.file_helper
-import helpers.string_helper
-import helpers.validation_helper
-
 
 app = FastAPI()
 # Allow all origins for CORS (you can customize this based on your requirements)
