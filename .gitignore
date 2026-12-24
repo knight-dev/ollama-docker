@@ -5,3 +5,5 @@ ollama/
 *.gguf
 *.ggml
 .idea/
+config.bat
+node_modules
